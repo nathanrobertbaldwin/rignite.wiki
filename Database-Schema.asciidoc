@@ -1,0 +1,3 @@
+https://drawsql.app/teams/teamsebass/diagrams/rignite   [Visual Representation of Database]
+
+https://docs.google.com/spreadsheets/d/1Rpn3XegvcG9CjLrT4cOxpauxEaB5X7vPl8iKkBK9qN4/edit?usp=sharing      [Schema with constraints]
