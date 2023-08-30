@@ -1,4 +1,4 @@
-1. Clone this repository: https://github.com/nathanrobertbaldwin/devquest.git
+1. Clone this repository: https://github.com/nathanrobertbaldwin/rignite.git
 
 2. Create a .env file and insert the following environmental variables:
 
